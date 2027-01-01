@@ -191,13 +191,13 @@
     ]
   };
   const FALLBACK_LINKS = {
-    "note": "Paste each product's checkout URL (https://...) to activate its Buy button. Leave an empty string to keep the 'Checkout link not configured yet' state. If you open the site via file:// after editing this file, also run: node build-embed.mjs",
+    "note": "Each product's checkout URL (Stripe-hosted payment link). Checkout is live: after payment Stripe shows the download link and ZIP password on its confirmation page and in the receipt email. Opened over http(s), the site reads this file directly; build-embed.mjs copies it into app.js for file:// use.",
     "links": {
       "wedding-budget-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/aFa4gA5Zfcjz8tufIs3ZK10"
       },
       "wedding-planner-pack": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/00w7sMbjz2IZ6lmao83ZK12"
       }
     }
   };
