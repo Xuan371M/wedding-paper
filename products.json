@@ -1,0 +1,175 @@
+{
+  "store": {
+    "name": "Wedding Paper",
+    "tagline": "A printable wedding planner and a budget tracker for the big day",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "priceNote": "One-time payment · USD"
+  },
+  "categories": [
+    {
+      "id": "spreadsheets",
+      "label": "Spreadsheets"
+    },
+    {
+      "id": "printables",
+      "label": "Printables"
+    }
+  ],
+  "products": [
+    {
+      "slug": "wedding-budget-tracker",
+      "title": "Wedding Budget & Vendor Tracker",
+      "subtitle": "Budget, vendors, payments, guests and gifts in one formula-driven Excel workbook with a dashboard that updates itself.",
+      "price": 12,
+      "category": "spreadsheets",
+      "format": "Excel workbook",
+      "formatLong": "Excel workbook (.xlsx)",
+      "bytes": 67216,
+      "cover": "covers/wedding-budget-tracker.svg",
+      "coverAlt": "Wedding Budget & Vendor Tracker cover — Excel workbook, $12",
+      "accent": "#8c3b58",
+      "accentSoft": "#f7e3e8",
+      "facts": [
+        "8 sheets",
+        "1,249 live formulas",
+        "100 payment rows",
+        "Auto over-budget flags"
+      ],
+      "description": [
+        "Most wedding spreadsheets are a budget table with a guest list bolted on. This one works like a small system: you log each payment once on the Payment Schedule, and the Budget totals, vendor balances, upcoming-payments list and Dashboard all follow from it.",
+        "It arrives with a complete fictional sample wedding so you can see every flag, card and chart working before you replace anything with your own plans: 16 budget categories with estimated versus actual, vendor quotes and balances, a 100-row payment schedule with days-until counts, a 100-row guest list linked to gifts, and a thank-you tracker. Recalculated in Excel with zero error cells."
+      ],
+      "bestFor": "Couples (or planners) who want one calm Excel workbook for the whole wedding budget, vendor payments and guest list — without a subscription app.",
+      "includes": [
+        "Dashboard with budget, spent/committed, remaining and % paid cards, the next six unpaid instalments, an over-budget count and a planned-versus-actual chart",
+        "Budget sheet with 16 editable categories: estimated, actual/committed, paid to date, remaining, still to pay, % used and a status flag",
+        "Vendors sheet: 30 rows with contact, quote, deposit paid, balance, next due date and booking status",
+        "Payment Schedule: 100 rows where balance, days until and status calculate automatically, with vendors pulled from your Vendors list",
+        "Guest List: 100 rows with RSVP, meal, table, +1 and invitation-sent dropdowns, plus an automatic gift-received flag",
+        "Gifts: 100 rows with value, received date, automatic follow-up date and thank-you status",
+        "Hidden Lists sheet driving every dropdown, an Instructions sheet and print-ready layouts"
+      ],
+      "deliverables": [
+        "../products-v2/wedding-budget-tracker/wedding-budget-tracker.xlsx"
+      ],
+      "contentsLabel": "The sheets",
+      "contents": [
+        {
+          "name": "Dashboard",
+          "detail": "Budget, spent/committed, remaining and % paid; still to pay, due in the next 60 days, over-budget categories and guests confirmed; the next six unpaid instalments; a category table and a planned-versus-actual chart."
+        },
+        {
+          "name": "Budget",
+          "detail": "16 editable categories with Estimated Budget, Actual/Committed, Paid to Date, Remaining, Still to Pay, % Used, a Status flag and Notes, plus a TOTAL row and over-budget count."
+        },
+        {
+          "name": "Vendors",
+          "detail": "30 formatted rows: vendor, category dropdown, contact, quote, deposit/paid to date, balance, next due date, booking status and notes."
+        },
+        {
+          "name": "Payment Schedule",
+          "detail": "100 formatted rows: due date, vendor and category dropdowns, amount due, amount paid, and automatic balance, days until and status."
+        },
+        {
+          "name": "Guest List",
+          "detail": "100 formatted rows: guest, party, RSVP, meal, table, +1 and invitation-sent dropdowns, with an automatic gift-received flag."
+        },
+        {
+          "name": "Gifts",
+          "detail": "100 formatted rows: from, relationship, gift, value, received date, thank-you status and date sent, with an automatic follow-up date."
+        },
+        {
+          "name": "Instructions",
+          "detail": "A five-step getting-started guide, a sheet-by-sheet map and the calculation logic behind each sheet."
+        },
+        {
+          "name": "Lists",
+          "detail": "The hidden sheet behind the dropdowns: 16 categories, vendor statuses, RSVP options, meal choices, tables and Yes/No."
+        }
+      ],
+      "fileSize": "66 KB"
+    },
+    {
+      "slug": "wedding-planner-pack",
+      "title": "Wedding Planner Printable Pack",
+      "subtitle": "A 10-page US Letter printable planner for the budget, guests, vendors, 12-month checklist, day-of timeline, seating and vows — print and write by hand.",
+      "price": 9,
+      "category": "printables",
+      "format": "Printable PDF",
+      "formatLong": "Printable PDF (.pdf) — 10 pages, US Letter",
+      "bytes": 172170,
+      "cover": "covers/wedding-planner-pack.svg",
+      "coverAlt": "Wedding Planner Printable Pack cover — printable PDF, 10 pages, $9",
+      "accent": "#54705a",
+      "accentSoft": "#e3ece4",
+      "facts": [
+        "10 pages",
+        "US Letter",
+        "48-task checklist",
+        "Print at home"
+      ],
+      "description": [
+        "One tidy printed home for the whole wedding: budget overview, guest list, vendor contacts, a 12-month checklist that works back from your date, a day-of timeline, ceremony order, seating chart, vows and notes, and a honeymoon planner.",
+        "Every page is a fill-in form designed to be printed on US Letter paper and written by hand — no app, no login. The 10 pages use a calm sage-and-blush palette with selectable text and embedded fonts so they print the same everywhere. The PDF is not fillable; you print it and write in it."
+      ],
+      "bestFor": "Couples planning a wedding of any size who prefer pen and paper, or want one printed binder for the budget, guests and decisions.",
+      "includes": [
+        "Cover page with space for your names and wedding date",
+        "Budget overview: summary boxes, 15 category rows and money notes",
+        "Guest list: invited / attending / declined / awaiting counters and 20 guest rows with side, RSVP, meal and notes",
+        "Vendor contacts: 8 vendor cards with contact details, deposits, due dates and a booked checkbox",
+        "12-month checklist: 48 tasks across 12 monthly sections, working back from your date",
+        "Day-of timeline: 18 pre-filled moments with time, who and notes columns",
+        "Ceremony order, seating chart (head table, Tables 2–6, floor-plan sketch), vows & notes prompts, and a honeymoon planner"
+      ],
+      "deliverables": [
+        "../products-v2/wedding-planner-pack/wedding-planner-pack.pdf"
+      ],
+      "contentsLabel": "The pages",
+      "contents": [
+        {
+          "name": "1 · Cover",
+          "detail": "Title page with space for your names and wedding date."
+        },
+        {
+          "name": "2 · Budget overview",
+          "detail": "Summary boxes, 15 category rows and money notes."
+        },
+        {
+          "name": "3 · Guest list",
+          "detail": "Invited / attending / declined / awaiting reply counters, plus 20 guest rows with side, RSVP, meal and notes."
+        },
+        {
+          "name": "4 · Vendor contacts",
+          "detail": "8 vendor cards with contact details, deposits, due dates and a booked checkbox."
+        },
+        {
+          "name": "5 · 12-month checklist",
+          "detail": "48 tasks across 12 monthly sections, working back from your date."
+        },
+        {
+          "name": "6 · Day-of timeline",
+          "detail": "18 pre-filled moments with time, who and notes columns."
+        },
+        {
+          "name": "7 · Ceremony order",
+          "detail": "Processional order, ceremony elements, words and readings, music cues."
+        },
+        {
+          "name": "8 · Seating chart",
+          "detail": "Head table, Tables 2–6, table notes, late changes and a floor-plan sketch."
+        },
+        {
+          "name": "9 · Vows & notes",
+          "detail": "Six prompts plus space for notes, readings and toasts."
+        },
+        {
+          "name": "10 · Honeymoon planner",
+          "detail": "Trip budget, booking checklist, day-by-day ideas and packing essentials."
+        }
+      ],
+      "fileSize": "168 KB"
+    }
+  ]
+}

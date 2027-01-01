@@ -1,0 +1,11 @@
+{
+  "note": "Paste each product's checkout URL (https://...) to activate its Buy button. Leave an empty string to keep the 'Checkout link not configured yet' state. If you open the site via file:// after editing this file, also run: node build-embed.mjs",
+  "links": {
+    "wedding-budget-tracker": {
+      "checkoutUrl": ""
+    },
+    "wedding-planner-pack": {
+      "checkoutUrl": ""
+    }
+  }
+}
